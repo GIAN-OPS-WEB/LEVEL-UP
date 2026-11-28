@@ -1,0 +1,8 @@
+{
+  "name": "Level Up",
+  "description": "A lightning-fast, offline-first survival guide for modern life covering practical skills across home, first-aid, mental health, finance, cyber, legal, career, and travel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
